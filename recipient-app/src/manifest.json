@@ -1,0 +1,21 @@
+{
+  "name": "礼品兑换",
+  "appid": "__UNI__GIFT_PICKUP__",
+  "description": "礼品卡兑换、自提与邮寄申请",
+  "versionName": "0.1.0",
+  "versionCode": "10",
+  "transformPx": false,
+  "app-plus": {},
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": true
+    },
+    "usingComponents": true
+  },
+  "h5": {
+    "router": {
+      "mode": "hash"
+    }
+  }
+}
